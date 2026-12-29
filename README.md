@@ -7,8 +7,8 @@
 <table>
 
 - 👋 Hi, I’m **Kien**, you can call me Kevin for short
-- 👀 I’m interested in **Physics**, **Engineering**, **AI** and **scientific programmable matter**
-- 🌱 I’m currently an undergraduate student major in **Physics**
+- 👀 I’m interested in **Analog IC Design**, **Physics**, and **scientific programmable matter**
+- 🌱 I’m currently an Analog IC Layout Engineer at Infineon Technologies, and an undergraduate student major in **Physics**
 - 📫 Feel free to reach me via **Kien.Pham@campus.lmu.de**
 - ⚡ Visit my page here **https://keinkem.me**
 - 😄 Pronouns: he/him
